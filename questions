@@ -1,0 +1,56 @@
+Fragen an Morpheus/HPE – Meeting 25.11.2026
+25. Nov. 2026 · @Mustafa Rafati
+Ziel des Gesprächs
+Ziel: Bei sicherheitskritischen Updates früher und verlässlicher informiert werden und im Support schneller bei den richtigen Leuten landen. Die Abschnitte stehen nach Priorität; reicht die Zeit nicht, zuerst 1 bis 3.
+1.  Sicherheitskritische Updates: Informationskanal
+2.  Downloads im HPE Software Center
+3.  Eskalation im Support
+4.  Kontaktdaten und Vertretung
+5.  Technische Fragen zu 9.0.2-4
+6.  Rückmeldungen der automatischen Systeme
+1. Sicherheitskritische Updates: Informationskanal
+Sicherheitsrelevante Meldungen fallen uns bisher teils nur zufällig auf. Beispiel für eine solche Meldung: Bulletin HPESBVS05182 vom 19.11.2026, CVSS 8.8, behoben in 9.0.2-4.
+[ ] Gibt es einen direkten E-Mail-Kanal an unser Team bei sicherheitskritischen Morpheus-Updates, zusätzlich zum allgemeinen Bulletin-Abo?
+[ ] Kann die Meldung gleich enthalten: betroffene Versionen, Schweregrad, behobene Version, Download-Link?
+[ ] Bekommen Kunden mit Supportvertrag solche Informationen früher oder direkter als über das öffentliche Bulletin?
+[ ] An wen wenden wir uns, wenn eine Meldung uns nicht erreicht hat?
+Antworten:
+2. Downloads im HPE Software Center
+Im Software Center ist es schwer, die richtige Datei zu finden. Ein fester Link pro Version würde helfen, auch falls eine Datei später verschoben wird.
+[ ] Kann das Software Center bei einer neuen Version automatisch eine E-Mail mit direktem Download-Link schicken?
+[ ] Gibt es dauerhafte Links pro Build, die nicht ablaufen?
+[ ] Wie finden wir ältere Builds wieder, etwa für einen Rückweg?
+[ ] Gibt es einen Tipp oder eine Anleitung, wie man im Software Center gezielt nach Morpheus-Paketen sucht?
+Antworten:
+3. Eskalation im Support
+Bei Entwicklungsfragen dauert der Weg über alle Support-Level oft lange. Gesucht ist ein kürzerer Weg zu Level 3 oder zur Entwicklung.
+[ ] Gibt es einen Weg, Entwicklungsfragen direkt an Level 3 oder an die Entwickler zu geben?
+[ ] Gibt es Ticket-Kategorien, Schweregrade oder Formulierungen, an denen der Support erkennt, dass ein Fall direkt weitergehen soll?
+[ ] Welche Angaben sollen im Ticket von Anfang an stehen, damit es nicht in Level 1 hängen bleibt? Zum Beispiel Version, Logs, Ausgabe von morpheus-ctl status.
+[ ] Welche Reaktionszeiten sagt unser Supportvertrag zu, und wo sehen wir sie?
+Antworten:
+4. Kontaktdaten und Vertretung
+Bei der Vertretung unserer Ansprechperson funktionieren Link bzw. E-Mail-Adresse nicht.
+[ ] Aktuelle Kontaktdaten der Vertretung erfragen und bei uns aktualisieren.
+[ ] Kann HPE eine feste Ansprechperson für Morpheus nennen, auch für Abwesenheiten?
+[ ] Gibt es eine Sammeladresse oder ein Team-Postfach, das immer erreichbar ist?
+Antworten:
+5. Technische Fragen zu 9.0.2-4
+In der Testumgebung gemessen (23.11.2026): nginx 1.30.4 mit OpenSSL 3.0.18. Laut nginx.org ist erst 1.30.7 (18.11.2026) gegen alle Meldungen von 2026 korrigiert; OpenSSL 3.0 hat seit 07.09.2026 keine öffentlichen Sicherheitskorrekturen mehr. Die CVE-Zuordnung vor dem Termin auf nginx.org gegenprüfen.
+[ ] Wann liefert Morpheus nginx 1.30.7 oder neuer aus?
+[ ] Sind Sicherheitskorrekturen in das mitgelieferte nginx 1.30.4 zurückportiert?
+[ ] Was ist der Plan für OpenSSL nach dem Lebensende von 3.0, zum Beispiel ein Wechsel auf 3.5 LTS?
+[ ] Gibt es pro Build eine offizielle Komponentenliste oder SBOM? Ist /opt/morpheus/version-manifest.txt die verbindliche Quelle?
+[ ] Soll das Paket morpheus-appliance-supplemental-8.1.2-1 nach dem Update auf 9.0.2-x entfernt werden?
+Antworten:
+6. Rückmeldungen der automatischen Systeme
+Die automatischen Antworten aus Support und Systemen sind oft zu allgemein. Ein konkretes Beispiel macht die Kritik greifbar.
+Eigenes Beispiel (vor dem Termin eintragen):
+[ ] Lassen sich automatische Antworten so einstellen, dass sie Ticketstand, nächsten Schritt und zuständige Stelle nennen?
+[ ] Wo können wir Feedback zu automatischen Meldungen offiziell einreichen?
+Antworten:
+Nach dem Meeting
+[ ] Antworten in eigenen Worten unter die Abschnitte schreiben, am selben Tag.
+[ ] Neue Kontaktdaten im Team-Notizbuch aktualisieren.
+[ ] Zusagen von HPE mit Datum als Termin oder Aufgabe eintragen.
+[ ] Offene Punkte aus Abschnitt 5 in die Morpheus-Wissensbasis übertragen
